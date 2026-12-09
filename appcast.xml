@@ -6,6 +6,15 @@
     <description>Parcelo updates</description>
     <language>en</language>
     <item>
+      <title>Parcelo 1.0 (3)</title>
+      <pubDate>Tue, 08 Dec 2026 17:14:31 -0800</pubDate>
+      <sparkle:version>3</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[Rounded popover; open files with Parcelo from Finder.]]></description>
+      <enclosure url="https://github.com/chezpaul/parcelo-releases/releases/download/v1.0-3/Parcelo-1.0-3.zip" sparkle:edSignature="S5bI41mG8FSxhR+vhI2zegReCosK7L9oIQNHo2Y/hzb8y16U5GWaFPXc24DMKFhRKACzMXa0xa9cPFuUQ3X/Cw==" length="1560755" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Parcelo 1.0 (2)</title>
       <pubDate>Tue, 08 Dec 2026 17:11:51 -0800</pubDate>
       <sparkle:version>2</sparkle:version>
