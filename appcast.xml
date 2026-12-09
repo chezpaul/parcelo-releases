@@ -6,6 +6,15 @@
     <description>Parcelo updates</description>
     <language>en</language>
     <item>
+      <title>Parcelo 1.0 (9)</title>
+      <pubDate>Tue, 08 Dec 2026 21:26:05 -0800</pubDate>
+      <sparkle:version>9</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[People: pick who gets the link while it uploads, with Contacts photos. Email from the server, Messages and WhatsApp open ready to send. City of each download.]]></description>
+      <enclosure url="https://github.com/chezpaul/parcelo-releases/releases/download/v1.0-9/Parcelo-1.0-9.zip" sparkle:edSignature="ckx04aE7UfVHiGw/ogbFdV+T7GAJA1HwoNn6d9ixtDJ2gkVViLeux2hPUxeNUYkuIvPQ/hZsoxKAJnk9197QDg==" length="1857352" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Parcelo 1.0 (8)</title>
       <pubDate>Tue, 08 Dec 2026 20:58:03 -0800</pubDate>
       <sparkle:version>8</sparkle:version>
