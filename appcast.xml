@@ -6,6 +6,15 @@
     <description>Parcelo updates</description>
     <language>en</language>
     <item>
+      <title>Parcelo 1.0 (2)</title>
+      <pubDate>Tue, 08 Dec 2026 17:11:51 -0800</pubDate>
+      <sparkle:version>2</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[Drop files on the menu bar icon, choose the OneDrive folder, upload with progress.]]></description>
+      <enclosure url="https://github.com/chezpaul/parcelo-releases/releases/download/v1.0-2/Parcelo-1.0-2.zip" sparkle:edSignature="vo55E3lorVG0ZTW2frra9J5F0PQ2Nf0i42MCv0+Cv6vz9QAa2aySzb65shHAfoFZNp+pedapbsuFr4HTzA5JBQ==" length="1559854" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Parcelo 1.0 (1)</title>
       <pubDate>Tue, 08 Dec 2026 16:48:47 -0800</pubDate>
       <sparkle:version>1</sparkle:version>
