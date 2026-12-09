@@ -5,5 +5,14 @@
     <link>https://raw.githubusercontent.com/chezpaul/parcelo-releases/main/appcast.xml</link>
     <description>Parcelo updates</description>
     <language>en</language>
+    <item>
+      <title>Parcelo 1.0 (1)</title>
+      <pubDate>Tue, 08 Dec 2026 16:48:47 -0800</pubDate>
+      <sparkle:version>1</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[First release: Microsoft sign-in, OneDrive folder list, Sparkle updates.]]></description>
+      <enclosure url="https://github.com/chezpaul/parcelo-releases/releases/download/v1.0-1/Parcelo-1.0-1.zip" sparkle:edSignature="Ja6w8Gbw69u2KO8DwCY7OqpEsnGcpBDDAtUlv8aH3YMXl3WEBeS+O4KPUp2ptQsMd9VhbTUEkKCPvyBLl4bvDQ==" length="1395384" type="application/octet-stream"/>
+    </item>
   </channel>
 </rss>
