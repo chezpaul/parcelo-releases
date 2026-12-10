@@ -6,6 +6,15 @@
     <description>Parcelo updates</description>
     <language>en</language>
     <item>
+      <title>Parcelo 1.0 (40)</title>
+      <pubDate>Thu, 10 Dec 2026 11:41:57 -0800</pubDate>
+      <sparkle:version>40</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[Deletes on one Mac now leave the other Mac's HISTORY too.]]></description>
+      <enclosure url="https://github.com/chezpaul/parcelo-releases/releases/download/v1.0-40/Parcelo-1.0-40.zip" sparkle:edSignature="gTp/JbZcza+oYU4w2DT5HJnWv/745FSY3mLyzb4Qu1IBCAbII9HLLP66zChULZg7K78sfKwD2XgcFmSqqCIWBg==" length="3165815" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Parcelo 1.0 (39)</title>
       <pubDate>Wed, 09 Dec 2026 23:28:10 -0800</pubDate>
       <sparkle:version>39</sparkle:version>
