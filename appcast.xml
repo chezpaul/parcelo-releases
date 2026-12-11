@@ -6,6 +6,15 @@
     <description>Parcelo updates</description>
     <language>en</language>
     <item>
+      <title>Parcelo 1.0 (47)</title>
+      <pubDate>Thu, 10 Dec 2026 20:17:54 -0800</pubDate>
+      <sparkle:version>47</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[Request uploads: no wait for iCloud when a request is brand new]]></description>
+      <enclosure url="https://github.com/chezpaul/parcelo-releases/releases/download/v1.0-47/Parcelo-1.0-47.zip" sparkle:edSignature="NVLWyIsG+JSGnRPHxRWVUzs+CO+J95PhNFLXGE3sWBBWaIcZ7Cr5nmj4Y1r8dZwbE8ZJkeZjjA9IGdikLv0yDw==" length="3354241" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Parcelo 1.0 (46)</title>
       <pubDate>Thu, 10 Dec 2026 19:45:22 -0800</pubDate>
       <sparkle:version>46</sparkle:version>
