@@ -6,6 +6,15 @@
     <description>Parcelo updates</description>
     <language>en</language>
     <item>
+      <title>Parcelo 1.0 (44)</title>
+      <pubDate>Thu, 10 Dec 2026 18:03:47 -0800</pubDate>
+      <sparkle:version>44</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[Ask for files: REQUEST in SEND, request rows in HISTORY]]></description>
+      <enclosure url="https://github.com/chezpaul/parcelo-releases/releases/download/v1.0-44/Parcelo-1.0-44.zip" sparkle:edSignature="J146P8qeB1zTKg+OUARci8sL+xAQHSy0xnlbM6M6llsNQc5id09z0rkXxcDK51UEFudKcO0W37JsHHyxodbTAw==" length="3339578" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Parcelo 1.0 (43)</title>
       <pubDate>Thu, 10 Dec 2026 17:18:06 -0800</pubDate>
       <sparkle:version>43</sparkle:version>
